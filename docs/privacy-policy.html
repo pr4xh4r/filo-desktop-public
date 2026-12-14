@@ -2,11 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta id="theme-color-meta" name="theme-color" content="#f2f2f7">
   <title>Privacy Policy — Filo Desktop</title>
   <link rel="icon" href="assets/images/logo_light.webp">
   <script>
-(function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+(function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var m=document.getElementById('theme-color-meta');if(m)m.setAttribute('content',t==='dark'?'#000000':'#f2f2f7');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
 </script>
   <link rel="stylesheet" href="assets/filo-site.css">
 </head>
@@ -19,19 +21,39 @@
         <span class="brand-wordmark">filo</span>
         <span class="beta-pill">DESKTOP · BETA</span>
       </a>
-      <nav class="nav-group" aria-label="Primary Navigation">
-        <a class="nav-link" href="index.html">Home</a>
-        <a class="nav-link active" href="privacy-policy.html">Privacy Policy</a>
-        <a class="nav-link" href="terms-of-service.html">Terms</a>
-        <a class="nav-link" href="support.html">Support</a>
-        <a class="nav-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases">Releases</a>
-        <a class="nav-link" href="https://pr4xh4r.github.io/filo-public/">Mobile</a>
-        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-        </button>
-      </nav>
+      <div class="topbar-right">
+        <nav class="nav-group" aria-label="Primary Navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="privacy-policy.html">Privacy Policy</a>
+          <a class="nav-link" href="terms-of-service.html">Terms</a>
+          <a class="nav-link" href="support.html">Support</a>
+          <a class="nav-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases">Releases</a>
+          <a class="nav-link" href="https://pr4xh4r.github.io/filo-public/">Mobile</a>
+        </nav>
+        <div class="header-controls">
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+          <button id="menu-toggle" class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg>
+            <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
     </div>
+    <nav id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-inner">
+        <div class="drawer-group">
+          <a class="drawer-link" href="index.html"><span>Home & Downloads</span><span class="drawer-tag">v1.0.7</span></a>
+          <a class="drawer-link active" href="privacy-policy.html"><span>Privacy Policy</span><span class="drawer-tag">Zero-Knowledge</span></a>
+          <a class="drawer-link" href="terms-of-service.html"><span>Terms of Service</span><span class="drawer-tag">Legal</span></a>
+          <a class="drawer-link" href="support.html"><span>Support & Issues</span><span class="drawer-tag">Help</span></a>
+          <a class="drawer-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Binaries &nearr;</span></a>
+          <a class="drawer-link" href="https://pr4xh4r.github.io/filo-public/"><span>Filo Mobile</span><span class="drawer-tag">Switch &rarr;</span></a>
+        </div>
+      </div>
+    </nav>
   </header>
 
   <main class="container narrow">
