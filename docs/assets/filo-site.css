@@ -90,6 +90,8 @@ html[data-theme="dark"] {
 }
 
 html {
+  background: var(--bg);
+  color: var(--text);
   -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
@@ -334,6 +336,7 @@ html[data-theme="dark"] .theme-img-dark {
 .menu-btn svg {
   width: 18px;
   height: 18px;
+  pointer-events: none;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -402,12 +405,18 @@ html[data-theme="dark"] .icon-moon {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  width: 100%;
   min-height: 46px;
   padding: 10px 16px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: inherit;
   font-size: 0.96rem;
   font-weight: 600;
   color: var(--text);
-  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  cursor: pointer;
   transition: background-color 110ms ease;
 }
 

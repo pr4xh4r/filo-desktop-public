@@ -3,14 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="color-scheme" content="light dark">
+  <meta id="color-scheme-meta" name="color-scheme" content="light dark">
   <meta id="theme-color-meta" name="theme-color" content="#f2f2f7">
   <title>Privacy Policy | Filo Desktop</title>
   <link rel="icon" href="assets/images/logo_light.webp">
   <script>
-(function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var m=document.getElementById('theme-color-meta');if(m)m.setAttribute('content',t==='dark'?'#000000':'#f2f2f7');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+(function(){
+  var k='filo_docs_theme';
+  function sys(){try{return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}catch(e){return 'light';}}
+  function syncUi(){
+    var t=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
+    var btn=document.getElementById('theme-toggle');
+    if(btn){
+      btn.setAttribute('aria-pressed',t==='dark'?'true':'false');
+      btn.setAttribute('title',t==='dark'?'Switch to light mode':'Switch to dark mode');
+      btn.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');
+    }
+    var lbl=document.getElementById('drawer-theme-state');
+    if(lbl)lbl.textContent=t==='dark'?'Dark · Tap for Light':'Light · Tap for Dark';
+  }
+  function apply(t,persist){
+    t=(t==='dark')?'dark':'light';
+    var r=document.documentElement;
+    r.setAttribute('data-theme',t);
+    r.style.colorScheme=t;
+    var cs=document.getElementById('color-scheme-meta');
+    if(cs)cs.setAttribute('content',t);
+    var tc=document.getElementById('theme-color-meta');
+    if(tc)tc.setAttribute('content',t==='dark'?'#000000':'#f2f2f7');
+    if(persist){try{localStorage.setItem(k,t);}catch(e){}}
+    syncUi();
+  }
+  window.__filoApplyTheme=apply;
+  window.__filoSyncThemeUi=syncUi;
+  window.__filoToggleTheme=function(){
+    var cur=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
+    apply(cur==='dark'?'light':'dark',true);
+    return false;
+  };
+  var saved=null;
+  try{saved=localStorage.getItem(k);}catch(e){}
+  apply(saved==='dark'||saved==='light'?saved:sys(),false);
+})();
 </script>
-  <link rel="stylesheet" href="assets/filo-site.css">
+  <link rel="stylesheet" href="assets/filo-site.css?v=1.0.7-5">
 </head>
 <body>
   <header class="topbar">
@@ -31,7 +67,7 @@
           <a class="nav-link" href="https://pr4xh4r.github.io/filo-public/">Mobile</a>
         </nav>
         <div class="header-controls">
-          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
+          <button id="theme-toggle" class="theme-btn" type="button" onclick="return window.__filoToggleTheme && window.__filoToggleTheme();" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
             <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           </button>
@@ -51,6 +87,7 @@
           <a class="drawer-link" href="support.html"><span>Support & Issues</span><span class="drawer-tag">Help</span></a>
           <a class="drawer-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Downloads &nearr;</span></a>
           <a class="drawer-link" href="https://pr4xh4r.github.io/filo-public/"><span>Filo Mobile</span><span class="drawer-tag">Switch &rarr;</span></a>
+          <button id="drawer-theme-toggle" class="drawer-link" type="button" onclick="return window.__filoToggleTheme && window.__filoToggleTheme();"><span>Theme</span><span id="drawer-theme-state" class="drawer-tag">Light · Tap for Dark</span></button>
         </div>
       </div>
     </nav>
@@ -132,6 +169,6 @@
     </footer>
   </main>
 
-  <script src="assets/filo-site.js"></script>
+  <script src="assets/filo-site.js?v=1.0.7-5"></script>
 </body>
 </html>
