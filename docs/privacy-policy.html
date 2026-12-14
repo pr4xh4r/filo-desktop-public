@@ -10,6 +10,7 @@
   <script>
 (function(){
   var k='filo_docs_theme';
+  var lastToggle=0;
   function sys(){try{return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}catch(e){return 'light';}}
   function syncUi(){
     var t=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
@@ -26,9 +27,16 @@
     t=(t==='dark')?'dark':'light';
     var r=document.documentElement;
     r.setAttribute('data-theme',t);
-    r.style.colorScheme=t;
+    r.classList.toggle('theme-dark',t==='dark');
+    r.classList.toggle('theme-light',t!=='dark');
+    r.style.colorScheme=t==='dark'?'only dark':'only light';
+    if(document.body){
+      document.body.setAttribute('data-theme',t);
+      document.body.classList.toggle('theme-dark',t==='dark');
+      document.body.classList.toggle('theme-light',t!=='dark');
+    }
     var cs=document.getElementById('color-scheme-meta');
-    if(cs)cs.setAttribute('content',t);
+    if(cs)cs.setAttribute('content',t==='dark'?'only dark':'only light');
     var tc=document.getElementById('theme-color-meta');
     if(tc)tc.setAttribute('content',t==='dark'?'#000000':'#f2f2f7');
     if(persist){try{localStorage.setItem(k,t);}catch(e){}}
@@ -36,7 +44,11 @@
   }
   window.__filoApplyTheme=apply;
   window.__filoSyncThemeUi=syncUi;
-  window.__filoToggleTheme=function(){
+  window.__filoToggleTheme=function(ev){
+    var now=Date.now();
+    if(now-lastToggle<120)return false;
+    lastToggle=now;
+    if(ev&&ev.stopPropagation)ev.stopPropagation();
     var cur=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
     apply(cur==='dark'?'light':'dark',true);
     return false;
@@ -44,9 +56,15 @@
   var saved=null;
   try{saved=localStorage.getItem(k);}catch(e){}
   apply(saved==='dark'||saved==='light'?saved:sys(),false);
+  if(document.readyState==='loading'){
+    document.addEventListener('DOMContentLoaded',function(){
+      var cur=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
+      apply(cur,false);
+    });
+  }
 })();
 </script>
-  <link rel="stylesheet" href="assets/filo-site.css?v=1.0.7-5">
+  <link rel="stylesheet" href="assets/filo-site.css?v=1.0.7-6">
 </head>
 <body>
   <header class="topbar">
@@ -67,7 +85,7 @@
           <a class="nav-link" href="https://pr4xh4r.github.io/filo-public/">Mobile</a>
         </nav>
         <div class="header-controls">
-          <button id="theme-toggle" class="theme-btn" type="button" onclick="return window.__filoToggleTheme && window.__filoToggleTheme();" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
+          <button id="theme-toggle" class="theme-btn" type="button" onclick="return window.__filoToggleTheme && window.__filoToggleTheme(event);" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
             <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           </button>
@@ -87,7 +105,7 @@
           <a class="drawer-link" href="support.html"><span>Support & Issues</span><span class="drawer-tag">Help</span></a>
           <a class="drawer-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Downloads &nearr;</span></a>
           <a class="drawer-link" href="https://pr4xh4r.github.io/filo-public/"><span>Filo Mobile</span><span class="drawer-tag">Switch &rarr;</span></a>
-          <button id="drawer-theme-toggle" class="drawer-link" type="button" onclick="return window.__filoToggleTheme && window.__filoToggleTheme();"><span>Theme</span><span id="drawer-theme-state" class="drawer-tag">Light · Tap for Dark</span></button>
+          <button id="drawer-theme-toggle" class="drawer-link" type="button" onclick="return window.__filoToggleTheme && window.__filoToggleTheme(event);"><span>Theme</span><span id="drawer-theme-state" class="drawer-tag">Light · Tap for Dark</span></button>
         </div>
       </div>
     </nav>
@@ -169,6 +187,6 @@
     </footer>
   </main>
 
-  <script src="assets/filo-site.js?v=1.0.7-5"></script>
+  <script src="assets/filo-site.js?v=1.0.7-6"></script>
 </body>
 </html>
