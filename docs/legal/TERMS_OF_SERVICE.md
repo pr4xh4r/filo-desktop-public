@@ -1,55 +1,54 @@
 # Terms of Service for Filo Desktop
 
-*Last Updated: December 14, 2026*  
-*Canonical Hosted URL: `https://pr4xh4r.github.io/filo-desktop-public/terms-of-service.html`*
+*Updated: December 14, 2026*  
+*Hosted URL: `https://pr4xh4r.github.io/filo-desktop-public/terms-of-service.html`*
 
 ## 1. Acceptance of Terms
-By downloading, installing, or using Filo Desktop (the "App"), including Filo Desktop (Linux, macOS, Windows) and companion mobile distributions, you agree to be bound by these Terms of Service ("Terms"). If you do not agree with any part of these Terms, you must not use the App.
+By downloading or using Filo Desktop ("the App"), including Linux, macOS, Windows, and mobile companion builds, you agree to these Terms of Service. If you do not agree, do not use the App.
 
 ---
 
-## 2. Description of Service
-Filo is a client-side utility application that allows users to encrypt personal files on-device and store them using their own existing Telegram account as a remote storage medium.
+## 2. What Filo Provides
+Filo is local client software that encrypts files on your device and stores them inside your own Telegram account.
 
-**FILO OPERATES NO BACKEND SERVERS AND PROVIDES NO CLOUD HOSTING SERVICES.**
-All storage capacity and networking are provided by Telegram through your own Telegram account.
-
----
-
-## 3. Independence and Trademark Disclaimer
-**Filo is an independent software application and is NOT affiliated with, authorized by, endorsed by, or in any way officially connected with Telegram FZ-LLC or any of its subsidiaries or affiliates.**
-
-The name "Telegram" as well as related names, marks, emblems, and images are registered trademarks of their respective owners. Use of the Telegram trademark in this application and its documentation is strictly nominative and for descriptive purposes only.
+**Filo runs no backend servers and provides no cloud hosting.**
+All remote storage capacity and delivery depend on Telegram through your personal Telegram account.
 
 ---
 
-## 4. User Responsibility & Passphrase Security (Zero-Knowledge)
-Filo is built on a **Zero-Knowledge Architecture**.
-- Your encryption keys are derived on your device from your secret passphrase.
-- **IF YOU LOSE YOUR PASSPHRASE AND RECOVERY KEY, YOUR DATA CANNOT BE RECOVERED BY ANYONE, INCLUDING THE DEVELOPERS OF FILO.**
-- You are solely responsible for memorizing, securing, and backing up your passphrase and recovery keys.
+## 3. Independence & Trademarks
+**Filo is an independent software product and is not affiliated with, authorized by, or endorsed by Telegram FZ-LLC or its affiliates.**
+
+"Telegram" and related marks belong to their respective owners and are used here only to describe compatibility.
 
 ---
 
-## 5. Third-Party Platform Policies & Distribution Disclosure
-- You acknowledge that your use of Telegram's storage is subject to Telegram's Terms of Service, Acceptable Use Policies, and API limits.
-- Telegram may, at its sole discretion, impose rate limits, file size caps, channel storage policies, or restrict API access. Filo developers are not liable for any disruptions, rate limits, account restrictions, or data loss resulting from Telegram's platform policies or infrastructure outages.
-- Desktop release packages (`.tar.gz`, `.AppImage`, `.zip`, `.exe`, `.dmg`), static announcement metadata (`broadcast.json`), and public distribution pages are hosted via GitHub (`github.com/pr4xh4r/filo-desktop-public`, `raw.githubusercontent.com`, `pr4xh4r.github.io/filo-desktop-public`), and store-distributed builds are governed by their applicable store terms (with external self-update prompts disabled in `STORE_BUILD=true` builds).
+## 4. Passphrases & Recovery
+- Your keys are derived on your device from your passphrase.
+- **If you lose both your passphrase and recovery key, your encrypted files cannot be recovered by the developers or anyone else.**
+- You are responsible for storing backups of your passphrase, recovery key, and `.filobackup` exports.
 
 ---
 
-## 6. Prohibited Uses
-You agree not to use Filo to upload, store, or transmit:
-1. Content that infringes on the intellectual property rights of any third party.
-2. Malicious software, viruses, or unlawful material.
-3. Content that violates Telegram's terms or applicable local and international laws.
+## 5. Telegram Rules & Distribution
+- Your use of Telegram storage is governed by Telegram's Terms of Service and API limits.
+- Telegram may enforce rate limits, file size caps, or account restrictions. The developers of Filo are not responsible for Telegram downtime, rate limits, or account changes.
+- Desktop installers and archives (`.tar.gz`, `.AppImage`, `.zip`, `.exe`, `.dmg`), `broadcast.json`, and documentation pages are hosted via GitHub (`github.com/pr4xh4r/filo-desktop-public`, `raw.githubusercontent.com`, `pr4xh4r.github.io/filo-desktop-public`). Store builds follow the terms of their app store, with external update prompts turned off when built with `STORE_BUILD=true`.
 
 ---
 
-## 7. Disclaimer of Warranties
-THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+## 6. Acceptable Use
+You agree not to use the App to store or distribute:
+1. Content that infringes another party's intellectual property rights.
+2. Malware, viruses, or illegal material.
+3. Material that violates Telegram's rules or applicable laws.
+
+---
+
+## 7. No Warranty
+The App is provided "as is" and "as available" without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, or non-infringement.
 
 ---
 
 ## 8. Limitation of Liability
-To the maximum extent permitted by applicable law, in no event shall the developers of Filo be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of data, loss of access, or service interruption.
+To the maximum extent allowed by law, the developers of Filo are not liable for indirect, incidental, special, consequential, or punitive damages, or for data loss, loss of access, or service outages.

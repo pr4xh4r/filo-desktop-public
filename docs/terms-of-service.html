@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <meta id="theme-color-meta" name="theme-color" content="#f2f2f7">
-  <title>Terms of Service — Filo Desktop</title>
+  <title>Terms of Service | Filo Desktop</title>
   <link rel="icon" href="assets/images/logo_light.webp">
   <script>
 (function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var m=document.getElementById('theme-color-meta');if(m)m.setAttribute('content',t==='dark'?'#000000':'#f2f2f7');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
@@ -24,7 +24,7 @@
       <div class="topbar-right">
         <nav class="nav-group" aria-label="Primary Navigation">
           <a class="nav-link" href="index.html">Home</a>
-          <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
+          <a class="nav-link" href="privacy-policy.html">Privacy</a>
           <a class="nav-link active" href="terms-of-service.html">Terms</a>
           <a class="nav-link" href="support.html">Support</a>
           <a class="nav-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases">Releases</a>
@@ -46,10 +46,10 @@
       <div class="mobile-drawer-inner">
         <div class="drawer-group">
           <a class="drawer-link" href="index.html"><span>Home & Downloads</span><span class="drawer-tag">v1.0.7</span></a>
-          <a class="drawer-link" href="privacy-policy.html"><span>Privacy Policy</span><span class="drawer-tag">Zero-Knowledge</span></a>
-          <a class="drawer-link active" href="terms-of-service.html"><span>Terms of Service</span><span class="drawer-tag">Legal</span></a>
+          <a class="drawer-link" href="privacy-policy.html"><span>Privacy Policy</span><span class="drawer-tag">Policy</span></a>
+          <a class="drawer-link active" href="terms-of-service.html"><span>Terms of Service</span><span class="drawer-tag">Terms</span></a>
           <a class="drawer-link" href="support.html"><span>Support & Issues</span><span class="drawer-tag">Help</span></a>
-          <a class="drawer-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Binaries &nearr;</span></a>
+          <a class="drawer-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Downloads &nearr;</span></a>
           <a class="drawer-link" href="https://pr4xh4r.github.io/filo-public/"><span>Filo Mobile</span><span class="drawer-tag">Switch &rarr;</span></a>
         </div>
       </div>
@@ -58,59 +58,58 @@
 
   <main class="container narrow">
     <header class="doc-header">
-      <span class="eyebrow">Legal &amp; Terms</span>
+      <span class="eyebrow">Terms of Service</span>
       <h1>Terms of Service for Filo Desktop</h1>
-      <p class="doc-meta">Last Updated: December 14, 2026 &nbsp;·&nbsp; Canonical URL: <code>https://pr4xh4r.github.io/filo-desktop-public/terms-of-service.html</code></p>
+      <p class="doc-meta">Updated: December 14, 2026 &nbsp;·&nbsp; <code>https://pr4xh4r.github.io/filo-desktop-public/terms-of-service.html</code></p>
       <div class="callout warn">
-        <strong>Passphrase Responsibility &amp; Independence Notice</strong>
-        If you lose both your secret passphrase and emergency recovery key, nobody — including the developers — can recover your data. Filo is an independent client and is not affiliated with Telegram FZ-LLC.
+        <strong>Important Notice</strong>
+        If you lose both your passphrase and your recovery key, nobody can decrypt or recover your files. Filo is an independent client and is not affiliated with Telegram FZ-LLC.
       </div>
     </header>
 
     <article class="doc-body">
       <h2>1. Acceptance of Terms</h2>
-      <p>By downloading, installing, or using Filo Desktop (the "App"), including Filo Desktop (Linux, macOS, Windows) and companion mobile distributions, you agree to be bound by these Terms of Service ("Terms"). If you do not agree with any part of these Terms, you must not use the App.</p>
+      <p>By downloading or using Filo Desktop ("the App"), including Linux, macOS, Windows, and mobile companion builds, you agree to these Terms of Service. If you do not agree, do not use the App.</p>
 
-      <h2>2. Description of Service</h2>
-      <p>Filo is a client-side utility application that allows users to encrypt personal files on-device and store them using their own existing Telegram account as a remote storage medium.</p>
-      <p><strong>FILO OPERATES NO BACKEND SERVERS AND PROVIDES NO CLOUD HOSTING SERVICES.</strong> All storage capacity and networking are provided by Telegram through your own Telegram account.</p>
+      <h2>2. What Filo Provides</h2>
+      <p>Filo is local client software that encrypts files on your device and stores them inside your own Telegram account.</p>
+      <p><strong>Filo runs no backend servers and provides no cloud hosting.</strong> All remote storage capacity and delivery depend on Telegram through your personal Telegram account.</p>
 
-      <h2>3. Independence and Trademark Disclaimer</h2>
-      <p><strong>Filo is an independent software application and is NOT affiliated with, authorized by, endorsed by, or in any way officially connected with Telegram FZ-LLC or any of its subsidiaries or affiliates.</strong></p>
-      <p>The name "Telegram" as well as related names, marks, emblems, and images are registered trademarks of their respective owners. Use of the Telegram trademark in this application and its documentation is strictly nominative and for descriptive purposes only.</p>
+      <h2>3. Independence &amp; Trademarks</h2>
+      <p><strong>Filo is an independent software product and is not affiliated with, authorized by, or endorsed by Telegram FZ-LLC or its affiliates.</strong></p>
+      <p>"Telegram" and related marks belong to their respective owners and are used here only to describe compatibility.</p>
 
-      <h2>4. User Responsibility &amp; Passphrase Security (Zero-Knowledge)</h2>
-      <p>Filo is built on a <strong>Zero-Knowledge Architecture</strong>:</p>
+      <h2>4. Passphrases &amp; Recovery</h2>
       <ul>
-        <li>Your encryption keys are derived on your device from your secret passphrase.</li>
-        <li><strong>IF YOU LOSE YOUR PASSPHRASE AND RECOVERY KEY, YOUR DATA CANNOT BE RECOVERED BY ANYONE, INCLUDING THE DEVELOPERS OF FILO.</strong></li>
-        <li>You are solely responsible for memorizing, securing, and backing up your passphrase and recovery keys.</li>
+        <li>Your keys are derived on your device from your passphrase.</li>
+        <li><strong>If you lose both your passphrase and recovery key, your encrypted files cannot be recovered by the developers or anyone else.</strong></li>
+        <li>You are responsible for storing backups of your passphrase, recovery key, and <code>.filobackup</code> exports.</li>
       </ul>
 
-      <h2>5. Third-Party Platform Policies &amp; Distribution Disclosure</h2>
+      <h2>5. Telegram Rules &amp; Distribution</h2>
       <ul>
-        <li>You acknowledge that your use of Telegram's storage is subject to Telegram's Terms of Service, Acceptable Use Policies, and API limits.</li>
-        <li>Telegram may, at its sole discretion, impose rate limits, file size caps, channel storage policies, or restrict API access. Filo developers are not liable for any disruptions, rate limits, account restrictions, or data loss resulting from Telegram's platform policies or infrastructure outages.</li>
-        <li>Desktop release packages (<code>.tar.gz</code>, <code>.AppImage</code>, <code>.zip</code>, <code>.exe</code>, <code>.dmg</code>), static announcement metadata (<code>broadcast.json</code>), and public distribution pages are hosted via GitHub (<code>github.com/pr4xh4r/filo-desktop-public</code> / <code>raw.githubusercontent.com</code> / <code>pr4xh4r.github.io/filo-desktop-public</code>), and store-distributed builds are governed by their applicable store terms (with external self-update prompts disabled in <code>STORE_BUILD=true</code> builds).</li>
+        <li>Your use of Telegram storage is governed by Telegram's Terms of Service and API limits.</li>
+        <li>Telegram may enforce rate limits, file size caps, or account restrictions. The developers of Filo are not responsible for Telegram downtime, rate limits, or account changes.</li>
+        <li>Desktop installers and archives (<code>.tar.gz</code>, <code>.AppImage</code>, <code>.zip</code>, <code>.exe</code>, <code>.dmg</code>), <code>broadcast.json</code>, and documentation pages are hosted via GitHub (<code>github.com/pr4xh4r/filo-desktop-public</code> / <code>raw.githubusercontent.com</code> / <code>pr4xh4r.github.io/filo-desktop-public</code>). Store builds follow the terms of their app store, with external update prompts turned off when built with <code>STORE_BUILD=true</code>.</li>
       </ul>
 
-      <h2>6. Prohibited Uses</h2>
-      <p>You agree not to use Filo to upload, store, or transmit:</p>
+      <h2>6. Acceptable Use</h2>
+      <p>You agree not to use the App to store or distribute:</p>
       <ol>
-        <li>Content that infringes on the intellectual property rights of any third party.</li>
-        <li>Malicious software, viruses, or unlawful material.</li>
-        <li>Content that violates Telegram's terms or applicable local and international laws.</li>
+        <li>Content that infringes another party's intellectual property rights.</li>
+        <li>Malware, viruses, or illegal material.</li>
+        <li>Material that violates Telegram's rules or applicable laws.</li>
       </ol>
 
-      <h2>7. Disclaimer of Warranties</h2>
-      <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.</p>
+      <h2>7. No Warranty</h2>
+      <p>The App is provided "as is" and "as available" without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, or non-infringement.</p>
 
       <h2>8. Limitation of Liability</h2>
-      <p>To the maximum extent permitted by applicable law, in no event shall the developers of Filo be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of data, loss of access, or service interruption.</p>
+      <p>To the maximum extent allowed by law, the developers of Filo are not liable for indirect, incidental, special, consequential, or punitive damages, or for data loss, loss of access, or service outages.</p>
     </article>
 
     <footer class="footer">
-      <span>Filo v1.0.7 · Client-Side Zero-Knowledge Storage · Independent client, not affiliated with Telegram FZ-LLC.</span>
+      <span>Filo v1.0.7. Independent app, not affiliated with Telegram FZ-LLC.</span>
       <div class="footer-links">
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-service.html">Terms of Service</a>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <meta id="theme-color-meta" name="theme-color" content="#f2f2f7">
-  <title>Filo Desktop — Zero-Knowledge Personal Cloud Storage</title>
+  <title>Filo Desktop | Private Encrypted Storage</title>
   <link rel="icon" href="assets/images/logo_light.webp">
   <script>
 (function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);var m=document.getElementById('theme-color-meta');if(m)m.setAttribute('content',t==='dark'?'#000000':'#f2f2f7');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
@@ -24,7 +24,7 @@
       <div class="topbar-right">
         <nav class="nav-group" aria-label="Primary Navigation">
           <a class="nav-link active" href="index.html">Home</a>
-          <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
+          <a class="nav-link" href="privacy-policy.html">Privacy</a>
           <a class="nav-link" href="terms-of-service.html">Terms</a>
           <a class="nav-link" href="support.html">Support</a>
           <a class="nav-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases">Releases</a>
@@ -46,10 +46,10 @@
       <div class="mobile-drawer-inner">
         <div class="drawer-group">
           <a class="drawer-link active" href="index.html"><span>Home & Downloads</span><span class="drawer-tag">v1.0.7</span></a>
-          <a class="drawer-link" href="privacy-policy.html"><span>Privacy Policy</span><span class="drawer-tag">Zero-Knowledge</span></a>
-          <a class="drawer-link" href="terms-of-service.html"><span>Terms of Service</span><span class="drawer-tag">Legal</span></a>
+          <a class="drawer-link" href="privacy-policy.html"><span>Privacy Policy</span><span class="drawer-tag">Policy</span></a>
+          <a class="drawer-link" href="terms-of-service.html"><span>Terms of Service</span><span class="drawer-tag">Terms</span></a>
           <a class="drawer-link" href="support.html"><span>Support & Issues</span><span class="drawer-tag">Help</span></a>
-          <a class="drawer-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Binaries &nearr;</span></a>
+          <a class="drawer-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases"><span>GitHub Releases</span><span class="drawer-tag">Downloads &nearr;</span></a>
           <a class="drawer-link" href="https://pr4xh4r.github.io/filo-public/"><span>Filo Mobile</span><span class="drawer-tag">Switch &rarr;</span></a>
         </div>
       </div>
@@ -61,18 +61,18 @@
       <div>
         <span class="eyebrow">Linux, macOS &amp; Windows · v1.0.7</span>
         <h1 class="editorial-title">Welcome to <span class="handwriting">filo</span></h1>
-        <p class="hero-subtitle">Zero-knowledge encrypted cloud storage and streaming desktop workstation powered by your own private Telegram channels — zero developer servers or telemetry.</p>
+        <p class="hero-subtitle">Encrypt and store personal files on your computer using your own private Telegram channels, with no app servers or tracking.</p>
         <div class="cta-row">
-          <a class="btn-primary" href="#downloads">Download Filo Desktop v1.0.7 &darr;</a>
-          <a class="btn-secondary" href="https://github.com/pr4xh4r/filo-desktop-public/releases/tag/v1.0.7">All Release Assets</a>
+          <a class="btn-primary" href="#downloads">Download v1.0.7 &darr;</a>
+          <a class="btn-secondary" href="https://github.com/pr4xh4r/filo-desktop-public/releases/tag/v1.0.7">Release Assets</a>
         </div>
         <p class="hero-note">
-          Sync seamlessly with your phone via offline QR code or cloud index snapshots. Using Android or iOS? Visit <a href="https://pr4xh4r.github.io/filo-public/">Filo Mobile &rarr;</a>
+          Sync your folder index with your phone by QR code or backup file. On Android or iOS? Open <a href="https://pr4xh4r.github.io/filo-public/">Filo Mobile &rarr;</a>
         </p>
       </div>
       <div class="hero-art">
-        <img class="theme-img-light" src="assets/images/welcome.webp" alt="Filo desktop vault illustration">
-        <img class="theme-img-dark" src="assets/images/welcome_dark.webp" alt="Filo desktop vault illustration">
+        <img class="theme-img-light" src="assets/images/welcome.webp" alt="Filo desktop illustration">
+        <img class="theme-img-dark" src="assets/images/welcome_dark.webp" alt="Filo desktop illustration">
       </div>
     </section>
 
@@ -83,7 +83,7 @@
           <h2 class="card-title">Linux (x64)</h2>
           <span class="pill green">AppImage &amp; Tarball</span>
         </div>
-        <p>Includes bundled TDLib (<code>libtdjson.so</code>) and Poppler native preview support.</p>
+        <p>Bundled with TDLib (<code>libtdjson.so</code>) and built-in PDF preview support.</p>
         <div class="download-links">
           <div class="download-item">
             <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-x86_64.AppImage">AppImage (x86_64)</a>
@@ -100,9 +100,9 @@
       <article class="card">
         <div class="card-head">
           <h2 class="card-title">Windows (x64)</h2>
-          <span class="pill">Installer &amp; Portable</span>
+          <span class="pill">Installer &amp; ZIP</span>
         </div>
-        <p>Registers <code>.filo</code> and <code>.filobackup</code> handlers via Inno Setup or runs portable from ZIP.</p>
+        <p>Includes an installer with <code>.filo</code> and <code>.filobackup</code> file associations, or a portable ZIP folder.</p>
         <div class="download-links">
           <div class="download-item">
             <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-Setup-1.0.7-windows-x64.exe">Setup Installer (.exe)</a>
@@ -118,9 +118,9 @@
       <article class="card">
         <div class="card-head">
           <h2 class="card-title">macOS (Universal)</h2>
-          <span class="pill">Apple Silicon + Intel</span>
+          <span class="pill">Apple Silicon &amp; Intel</span>
         </div>
-        <p>Universal binary (<code>arm64</code> + <code>x86_64</code>) with universal TDLib and QuickTime/PDF preview.</p>
+        <p>Universal build for <code>arm64</code> and <code>x86_64</code> Macs with bundled TDLib and media preview.</p>
         <div class="download-links">
           <div class="download-item">
             <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-macos-universal.dmg">Universal DMG</a>
@@ -130,35 +130,35 @@
       </article>
     </section>
 
-    <div class="section-label">2. Zero-Knowledge Desktop Architecture</div>
+    <div class="section-label">2. How It Works</div>
     <section class="grid-3">
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">AES-256-GCM + Argon2id</h2>
+          <h2 class="card-title">Encrypted Before Upload</h2>
           <span class="pill">filo enc</span>
         </div>
-        <p>Files, thumbnails, and cloud index snapshots are encrypted on-device before hitting your private Telegram channel.</p>
+        <p>Files, thumbnails, and folder indexes are encrypted on your computer with AES-256-GCM and Argon2id before uploading to Telegram.</p>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">OS Credential Vault</h2>
+          <h2 class="card-title">System Key Storage</h2>
           <span class="pill">Keychain / DPAPI</span>
         </div>
-        <p>Wrapped master keys stay inside Windows Credential Manager / DPAPI, macOS Keychain, or Linux <code>libsecret</code>.</p>
+        <p>Wrapped keys stay inside Windows Credential Manager / DPAPI, macOS Keychain, or Linux Secret Service (<code>libsecret</code>).</p>
       </article>
 
       <article class="card">
         <div class="card-head">
           <h2 class="card-title">Offline QR Pairing</h2>
-          <span class="pill">Zero Camera Access</span>
+          <span class="pill">No Camera Needed</span>
         </div>
-        <p>Decode pairing QR screenshots (<code>.png</code> / <code>.jpg</code>) or tokens in a local isolate with no camera permissions required.</p>
+        <p>Pair with your phone by selecting a QR screenshot (<code>.png</code> or <code>.jpg</code>) or pasting a pairing code locally.</p>
       </article>
     </section>
 
     <footer class="footer">
-      <span>Filo v1.0.7 · Client-Side Zero-Knowledge Storage · Independent client, not affiliated with Telegram FZ-LLC.</span>
+      <span>Filo v1.0.7. Independent app, not affiliated with Telegram FZ-LLC.</span>
       <div class="footer-links">
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-service.html">Terms of Service</a>
