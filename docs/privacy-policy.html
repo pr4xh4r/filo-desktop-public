@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Filo Desktop</title>
+  <link rel="icon" href="assets/images/logo_light.webp">
+  <script>
+(function(){try{var t=localStorage.getItem('filo_docs_theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+  <link rel="stylesheet" href="assets/filo-site.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon theme-img-light" src="assets/images/logo_light.webp" alt="Filo logo">
+        <img class="brand-icon theme-img-dark" src="assets/images/logo_dark.webp" alt="Filo logo">
+        <span class="brand-wordmark">filo</span>
+        <span class="beta-pill">DESKTOP · BETA</span>
+      </a>
+      <nav class="nav-group" aria-label="Primary Navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-link" href="terms-of-service.html">Terms</a>
+        <a class="nav-link" href="support.html">Support</a>
+        <a class="nav-link" href="https://github.com/pr4xh4r/filo-desktop-public/releases">Releases</a>
+        <a class="nav-link" href="https://pr4xh4r.github.io/filo-public/">Mobile</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light / dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <header class="doc-header">
+      <span class="eyebrow">Legal &amp; Privacy</span>
+      <h1>Privacy Policy for Filo Desktop</h1>
+      <p class="doc-meta">Last Updated: December 14, 2026 &nbsp;·&nbsp; Canonical URL: <code>https://pr4xh4r.github.io/filo-desktop-public/privacy-policy.html</code></p>
+      <div class="callout">
+        <strong>Zero-Knowledge Summary</strong>
+        Filo operates zero developer servers, embeds zero analytics or tracking SDKs, and never receives your files, passphrases, or encryption keys. These documentation pages use strictly self-hosted fonts and local theme preferences with zero external trackers.
+      </div>
+    </header>
+
+    <article class="doc-body">
+      <h2>1. Introduction &amp; Core Principle</h2>
+      <p>Filo Desktop ("we", "our", or "the App") is committed to user privacy across desktop (Linux, macOS, Windows) and companion mobile platforms. Our foundational architecture is <strong>zero-knowledge and client-side</strong>:</p>
+      <ul>
+        <li><strong>We do not operate application backend servers.</strong></li>
+        <li><strong>We do not store your files, encryption keys, or vault metadata.</strong></li>
+        <li><strong>We do not embed advertising SDKs or third-party behavioral analytics.</strong></li>
+      </ul>
+      <p>Everything you store in your Filo space remains exclusively on your personal device and in your own private Telegram channel.</p>
+
+      <h2>2. Information We Do NOT Collect</h2>
+      <ul>
+        <li>We do <strong>not</strong> collect or store your name, email address, or phone number on developer-operated servers.</li>
+        <li>We do <strong>not</strong> collect your file names, folder names, file contents, or MIME types.</li>
+        <li>We do <strong>not</strong> collect advertising IDs, precise location data, or usage/click telemetry.</li>
+      </ul>
+
+      <h2>3. How Authentication, Encryption, and Pairing Work</h2>
+      <h3>3.1 Telegram Authentication &amp; Storage</h3>
+      <p>When you authenticate within Filo, the connection is established directly between your device and Telegram's official servers using Telegram's MTProto protocol (TDLib) or the official Telegram Bot API. Your phone number, verification codes, two-factor authentication (2FA) passwords, or Bot Tokens are transmitted directly between your device and Telegram FZ-LLC and are never received, recorded, or intercepted by the developers of Filo.</p>
+
+      <h3>3.2 On-Device Encryption &amp; Secure Key Storage</h3>
+      <p>Before any file or metadata in an encrypted space (<code>filo enc</code>) is uploaded to your Telegram account:</p>
+      <ol>
+        <li>It is encrypted directly on your device using <strong>AES-256-GCM</strong>.</li>
+        <li>The encryption key is derived on-device from your secret passphrase using <strong>Argon2id</strong>.</li>
+        <li>Telegram only receives authenticated ciphertext for encrypted spaces. Telegram cannot view the contents or encrypted metadata of those files. (Files placed in optional Viewable spaces <code>filo view</code> are stored as standard Telegram media for direct Telegram playback.)</li>
+        <li>Your wrapped master key and derived key bundles are saved exclusively in your operating system's secure storage (Windows Credential Manager / DPAPI, macOS Login Keychain, Linux Secret Service via <code>libsecret</code> / GNOME Keyring / KWallet, or iOS Keychain / Android Keystore on mobile sibling clients). Non-sensitive UI preferences such as theme mode are stored locally on disk (<code>filo_local_prefs.json</code>).</li>
+      </ol>
+
+      <h3>3.3 Offline QR Code Pairing</h3>
+      <p>On Filo Desktop, cross-device pairing decodes user-selected QR code images (<code>.png</code> / <code>.jpg</code>) or manually pasted pairing tokens completely offline inside a local isolate without requesting camera access or contacting any external server.</p>
+
+      <h2>4. Third-Party Services &amp; Network Requests</h2>
+      <p>Filo communicates over the network only with:</p>
+      <ul>
+        <li><strong>Telegram (Telegram FZ-LLC):</strong> Used solely as a user-directed authentication and storage backend. Your use of Telegram is governed by Telegram's own Privacy Policy and Terms of Service. <strong>Filo is an independent software application and is NOT affiliated with, authorized by, sponsored by, or endorsed by Telegram FZ-LLC.</strong></li>
+        <li><strong>GitHub (<code>raw.githubusercontent.com</code> / <code>api.github.com</code> / <code>github.com</code>):</strong> Non-store builds of Filo may fetch a static public announcement manifest (<code>broadcast.json</code>) or release metadata from <code>pr4xh4r/filo-desktop-public</code> to display release or service notices (in store builds compiled with <code>STORE_BUILD=true</code>, external app-update download prompts are suppressed). When this HTTPS request is made, GitHub/Fastly CDN processes standard HTTP transport metadata (such as your IP address and User-Agent) under GitHub's Privacy Statement. No personal vault data, credentials, or file metadata are included in this request.</li>
+      </ul>
+      <p>Filo does not embed advertising trackers or third-party behavioral analytics SDKs.</p>
+
+      <h2>5. Data Deletion and Portability (GDPR &amp; CCPA Compliance)</h2>
+      <p>You retain total control over your data:</p>
+      <ul>
+        <li><strong>Export All Data:</strong> The app provides an <strong>Export Everything</strong> tool to decrypt and package your stored files into a standard ZIP archive, plus off-Telegram encrypted <code>.filobackup</code> catalog export.</li>
+        <li><strong>Delete All Data:</strong> The app provides a <strong>Delete All My Data</strong> feature that permanently erases remote messages in your Telegram vault channel and wipes local databases, decrypted session caches, and OS secure storage credentials.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Filo does not knowingly collect or solicit data from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+      <h2>7. Contact</h2>
+      <p>For questions regarding this Privacy Policy or Filo Desktop, please visit our <a href="support.html">Support Page</a> or official public distribution repository at <a href="https://github.com/pr4xh4r/filo-desktop-public">github.com/pr4xh4r/filo-desktop-public</a>.</p>
+    </article>
+
+    <footer class="footer">
+      <span>Filo v1.0.7 · Client-Side Zero-Knowledge Storage · Independent client, not affiliated with Telegram FZ-LLC.</span>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+        <a href="https://github.com/pr4xh4r/filo-desktop-public/releases">Releases</a>
+        <a href="https://pr4xh4r.github.io/filo-public/">Mobile</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/filo-site.js"></script>
+</body>
+</html>

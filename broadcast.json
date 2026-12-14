@@ -1,0 +1,24 @@
+{
+  "broadcast": {
+    "id": "broadcast_welcome_01",
+    "title": "Welcome to Filo Desktop Vault!",
+    "message": "Your personal zero-knowledge cloud storage is ready. All files in encrypted spaces are protected on-device with AES-256-GCM inside your private Telegram channel 'filo enc'.",
+    "action_title": "Release Portal",
+    "action_url": "https://github.com/pr4xh4r/filo-desktop-public/releases",
+    "is_dismissible": true,
+    "priority": "normal",
+    "published_at": 1732500000000
+  },
+  "update": {
+    "latest_version": "1.0.7",
+    "title": "Filo Desktop v1.0.7 \u00b7 Production Release",
+    "changelog": [
+      "Cloud Index Backup conflict prompt and recovery hardening across Desktop & Mobile",
+      "Zero-knowledge AES-256-GCM + Argon2id encryption with OS Keychain / DPAPI / libsecret protection",
+      "Linux (AppImage & Tarball), Windows (Setup EXE & ZIP), and macOS Universal DMG with bundled TDLib",
+      "Offline QR code image pairing and local encrypted .filobackup recovery"
+    ],
+    "download_url": "https://github.com/pr4xh4r/filo-desktop-public/releases",
+    "is_mandatory": false
+  }
+}
