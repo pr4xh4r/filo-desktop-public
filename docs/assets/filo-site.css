@@ -764,13 +764,24 @@ html.theme-dark .icon-sun {
 }
 
 .card p + p,
-.card ul {
-  margin-top: 10px;
+.card ul,
+.card ol,
+.download-links + p,
+.card ol + p,
+.card ol + .download-links {
+  margin-top: 12px;
 }
 
-.card ul {
+.card ul,
+.card ol {
   padding-left: 18px;
   margin-bottom: 0;
+}
+
+.card ol li {
+  color: var(--text-2);
+  font-size: 0.94rem;
+  line-height: 1.6;
 }
 
 .card li + li {
@@ -806,12 +817,13 @@ html.theme-dark .icon-sun {
   overflow-wrap: anywhere;
 }
 
-.download-item a.sha {
+.download-item .sha {
   font-family: "JetBrains Mono", monospace;
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   color: var(--text-2);
   font-weight: 700;
   flex-shrink: 0;
+  white-space: nowrap;
   padding: 4px 10px;
   border-radius: 8px;
   background: var(--surface-2);
