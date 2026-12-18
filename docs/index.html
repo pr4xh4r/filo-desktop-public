@@ -114,15 +114,15 @@
   <main class="container">
     <section class="hero-card">
       <div>
-        <span class="eyebrow">Linux, macOS &amp; Windows · v1.0.7</span>
+        <span class="eyebrow">Windows, Mac &amp; Linux · v1.0.7</span>
         <h1 class="editorial-title">Welcome to <span class="handwriting">filo</span></h1>
-        <p class="hero-subtitle">Encrypt and store personal files on your computer using your own private Telegram channels, with no app servers or tracking.</p>
+        <p class="hero-subtitle">Keep your files, photos, and folders locked privately on your computer and safely saved in your own Telegram account — with no servers or tracking.</p>
         <div class="cta-row">
-          <a class="btn-primary" href="#downloads">Download v1.0.7 &darr;</a>
-          <a class="btn-secondary" href="https://github.com/pr4xh4r/filo-desktop-public/releases/tag/v1.0.7">Release Assets</a>
+          <a id="desktop-primary-cta" class="btn-primary" href="#downloads">Download for Computer &darr;</a>
+          <a class="btn-secondary" href="#downloads">All Computers</a>
         </div>
-        <p class="hero-note">
-          Sync your folder index with your phone by QR code or backup file. On Android or iOS? Open <a href="https://pr4xh4r.github.io/filo-public/">Filo Mobile &rarr;</a>
+        <p id="desktop-hero-note" class="hero-note">
+          Move folders between your phone and computer using a QR code or backup file. On Android or iPhone? Get <a href="https://pr4xh4r.github.io/filo-public/">Filo Mobile &rarr;</a>
         </p>
       </div>
       <div class="hero-art">
@@ -131,84 +131,85 @@
       </div>
     </section>
 
-    <div id="downloads" class="section-label">1. Desktop Downloads (v1.0.7)</div>
+    <div id="downloads" class="section-label">1. Choose Your Computer (v1.0.7)</div>
     <section class="grid-3">
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">Linux (x64)</h2>
-          <span class="pill green">AppImage &amp; Tarball</span>
+          <h2 class="card-title">Windows</h2>
+          <span class="pill green">Recommended</span>
         </div>
-        <p>Bundled with TDLib (<code>libtdjson.so</code>) and built-in PDF preview support.</p>
+        <p>Works on Windows 10 &amp; 11. Download the installer and double-click to set up Filo.</p>
         <div class="download-links">
           <div class="download-item">
-            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-x86_64.AppImage">AppImage (x86_64)</a>
-            <a class="sha" href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-x86_64.AppImage.sha256">.sha256</a>
+            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-Setup-1.0.7-windows-x64.exe">Windows Installer (.exe)</a>
+            <span class="sha">Easy Install</span>
           </div>
           <div class="download-item">
-            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-linux-x64.tar.gz">Tarball (.tar.gz)</a>
-            <a class="sha" href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-linux-x64.tar.gz.sha256">.sha256</a>
-          </div>
-        </div>
-        <pre>chmod +x Filo-1.0.7-x86_64.AppImage</pre>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
-          <h2 class="card-title">Windows (x64)</h2>
-          <span class="pill">Installer &amp; ZIP</span>
-        </div>
-        <p>Includes an installer with <code>.filo</code> and <code>.filobackup</code> file associations, or a portable ZIP folder.</p>
-        <div class="download-links">
-          <div class="download-item">
-            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-Setup-1.0.7-windows-x64.exe">Setup Installer (.exe)</a>
-            <a class="sha" href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-Setup-1.0.7-windows-x64.exe.sha256">.sha256</a>
-          </div>
-          <div class="download-item">
-            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-windows-x64.zip">Portable Archive (.zip)</a>
-            <a class="sha" href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-windows-x64.zip.sha256">.sha256</a>
+            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-windows-x64.zip">Portable Folder (.zip)</a>
+            <span class="sha">No install needed</span>
           </div>
         </div>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">macOS (Universal)</h2>
-          <span class="pill">Apple Silicon &amp; Intel</span>
+          <h2 class="card-title">Mac</h2>
+          <span class="pill">All Macs</span>
         </div>
-        <p>Universal build for <code>arm64</code> and <code>x86_64</code> Macs with bundled TDLib and media preview.</p>
+        <p>Works on both newer and older Macs. Open the download and drag Filo into Applications.</p>
         <div class="download-links">
           <div class="download-item">
-            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-macos-universal.dmg">Universal DMG</a>
-            <a class="sha" href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-macos-universal.dmg.sha256">.sha256</a>
+            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-macos-universal.dmg">Download for Mac (.dmg)</a>
+            <span class="sha">Apple Silicon &amp; Intel</span>
           </div>
         </div>
+        <p>If Mac asks to confirm opening, right-click <strong>Filo</strong> and click <strong>Open</strong>.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2 class="card-title">Linux</h2>
+          <span class="pill">One-File App</span>
+        </div>
+        <p>Ready-to-run app for Linux computers with built-in document and media preview.</p>
+        <div class="download-links">
+          <div class="download-item">
+            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-x86_64.AppImage">Linux App (.AppImage)</a>
+            <span class="sha">Easy · No install</span>
+          </div>
+          <div class="download-item">
+            <a href="https://github.com/pr4xh4r/filo-desktop-public/releases/download/v1.0.7/Filo-1.0.7-linux-x64.tar.gz">Compressed Folder (.tar.gz)</a>
+            <span class="sha">Extract &amp; run</span>
+          </div>
+        </div>
+        <p>Tip: Right-click the AppImage file &rarr; <strong>Properties</strong> &rarr; allow running as a program.</p>
       </article>
     </section>
 
-    <div class="section-label">2. How It Works</div>
+    <div class="section-label">2. Simple &amp; Private</div>
     <section class="grid-3">
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">Encrypted Before Upload</h2>
-          <span class="pill">filo enc</span>
+          <h2 class="card-title">Locked Before Upload</h2>
+          <span class="pill">Private</span>
         </div>
-        <p>Files, thumbnails, and folder indexes are encrypted on your computer with AES-256-GCM and Argon2id before uploading to Telegram.</p>
+        <p>Your files and folders are locked with your own password on your computer before they ever go to Telegram.</p>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">System Key Storage</h2>
-          <span class="pill">Keychain / DPAPI</span>
+          <h2 class="card-title">Saved Safely on Your Device</h2>
+          <span class="pill">No Servers</span>
         </div>
-        <p>Wrapped keys stay inside Windows Credential Manager / DPAPI, macOS Keychain, or Linux Secret Service (<code>libsecret</code>).</p>
+        <p>Your unlock key stays inside your own computer's secure storage. Filo never runs servers or sees your files.</p>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <h2 class="card-title">Offline QR Pairing</h2>
-          <span class="pill">No Camera Needed</span>
+          <h2 class="card-title">Easy Phone Sync</h2>
+          <span class="pill">QR or File</span>
         </div>
-        <p>Pair with your phone by selecting a QR screenshot (<code>.png</code> or <code>.jpg</code>) or pasting a pairing code locally.</p>
+        <p>Bring your folders over from your phone in seconds using a QR code photo or a backup file.</p>
       </article>
     </section>
 
@@ -224,6 +225,6 @@
     </footer>
   </main>
 
-  <script src="assets/filo-site.js?v=1.0.7-6"></script>
+  <script src="assets/filo-site.js?v=1.0.7-7"></script>
 </body>
 </html>
